@@ -1,10 +1,12 @@
 <div align="center">
 
-# Código Capixaba
+<img src="https://raw.githubusercontent.com/Codigo-Capixaba/.github/main/profile/banner.png" alt="Código Capixaba — Software com sotaque capixaba" width="100%">
 
-**Desenvolvimento de software feito no Espírito Santo, pro Brasil.**
+<br>
 
-[🌐 Site](https://www.codigocapixaba.com.br/)
+**Sites, sistemas e aplicativos feitos no ES, pro Brasil todo.**
+
+[🌐 Site](https://www.codigocapixaba.com.br/) · [💬 Solicitar orçamento](https://www.codigocapixaba.com.br/)
 
 </div>
 
@@ -12,21 +14,36 @@
 
 ## 👋 Quem somos
 
-Somos a **Código Capixaba**: criamos sistemas web, apps e soluções sob medida, do banco de dados à interface.
+Somos a **Código Capixaba**, uma empresa de desenvolvimento de software do Espírito Santo. Criamos sites, sistemas web e aplicativos sob medida, explicando o que vamos fazer e cumprindo o combinado.
+
+> Código bem escrito, do jeito capixaba.
+
+## 🧭 Como trabalhamos
+
+1. **Conversa:** entendemos o seu negócio e o problema a resolver.
+2. **Proposta:** escopo, prazo e valor fechados por escrito.
+3. **Desenvolvimento:** entregas semanais para você acompanhar.
+4. **Lançamento:** publicação, treinamento e suporte contínuo.
 
 ## 🛠️ Tecnologias
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React-132C60?style=for-the-badge&logo=react&logoColor=00A8DC)
+![TypeScript](https://img.shields.io/badge/TypeScript-095D97?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-132C60?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-C32B7F?style=for-the-badge&logo=nestjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-095D97?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-132C60?style=for-the-badge&logo=mongodb&logoColor=00A8DC)
 
 ## 📦 Projetos em destaque
 
-Confira os repositórios fixados aqui em cima 👆
+Os repositórios públicos fixados aqui em cima mostram um pouco do que a gente faz. 👆
 
-## 📬 Contato
+---
 
-- Site: [codigocapixaba.com.br](https://www.codigocapixaba.com.br/)
+<div align="center">
+
+**Software com sotaque capixaba.** 🌊
+
+[codigocapixaba.com.br](https://www.codigocapixaba.com.br/)
+
+</div>
