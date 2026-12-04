@@ -25,15 +25,6 @@ Somos a **Código Capixaba**, uma empresa de desenvolvimento de software do Esp�
 3. **Desenvolvimento:** entregas semanais para você acompanhar.
 4. **Lançamento:** publicação, treinamento e suporte contínuo.
 
-## 🛠️ Tecnologias
-
-![React](https://img.shields.io/badge/React-132C60?style=for-the-badge&logo=react&logoColor=00A8DC)
-![TypeScript](https://img.shields.io/badge/TypeScript-095D97?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-132C60?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-C32B7F?style=for-the-badge&logo=nestjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-095D97?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-132C60?style=for-the-badge&logo=mongodb&logoColor=00A8DC)
-
 ## 📦 Projetos em destaque
 
 Os repositórios públicos fixados aqui em cima mostram um pouco do que a gente faz. 👆
